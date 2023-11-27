@@ -1,7 +1,8 @@
 import { IndexType } from "./Enums";
 import { throwError } from "../../Exceptions";
 import { StringUtil } from "../../Utility/StringUtil";
-import * as XRegExp from "xregexp";
+import * as XRegExpAll from 'xregexp';
+const XRegExp = XRegExpAll.default || XRegExpAll;
 import { IndexSourceType } from "./IndexSourceType";
 
 const COMMENT_REGEX = XRegExp("(?:/\\*(?:[^*]|(?:\\*+[^*/]))*\\*+/)|(?://.*)", "gm");

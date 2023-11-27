@@ -1,8 +1,8 @@
-declare module "xregexp" {
-    const a: any;
-    export = a;
+declare module 'xregexp' {
+	const a: any;
+	export default a;
 }
 
 interface Console {
-    profileEnd(label: string);
+	profileEnd(label: string);
 }
