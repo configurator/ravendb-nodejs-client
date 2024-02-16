@@ -11,11 +11,9 @@ export class DocumentQueryHelper {
             return;
         }
 
-        if ((previousToken.constructor &&
-            previousToken.constructor.name === OpenSubclauseToken.name)
-            || (currentToken.constructor &&
-                (currentToken.constructor.name === CloseSubclauseToken.name
-                    || currentToken.constructor.name === IntersectMarkerToken.name))) {
+        if (previousToken instanceof OpenSubclauseToken
+            || currentToken instanceof CloseSubclauseToken
+            || currentToken instanceof IntersectMarkerToken) {
             return;
         }
         writer.append(" ");
